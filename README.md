@@ -1,4 +1,3 @@
-Markdown
 # Anna Blau - Portfolio de Animación 2D
 
 Proyecto web desarrollado en HTML5 y CSS3 para la presentación del portfolio profesional de Anna Blau.
@@ -11,8 +10,8 @@ Proyecto web desarrollado en HTML5 y CSS3 para la presentación del portfolio pr
 ## Estructura del proyecto
 
 - `index.html`: Página principal de presentación, especialidades y proceso de trabajo.
-- `Views/portfolio.html`: Galería de proyectos de animación 2D.
-- `Views/presupuesto.html`: Formulario de solicitud de presupuesto.
-- `Views/contacto.html`: Datos del estudio, ubicación y aviso legal.
-- `CSS/estilos.css`: Hoja de estilos principal y adaptación responsive.
-- `Images/` y `Fonts/`: Recursos gráficos y tipográficos.
+- `views/portfolio.html`: Galería de proyectos de animación 2D.
+- `views/presupuesto.html`: Formulario de solicitud de presupuesto.
+- `views/contacto.html`: Datos del estudio, ubicación y aviso legal.
+- `css/estilos.css`: Hoja de estilos principal y adaptación responsive.
+- `images/` y `Fonts/`: Recursos gráficos y tipográficos.
